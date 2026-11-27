@@ -1,4 +1,4 @@
-<h1 align="center">Merhaba, ben SorcererMedic 👋</h1>
+<h1 align="center">Merhaba, ben Sorcerer 👋</h1>
 <p align="center">
   Yazılım mühendisliği yolculuğumda ürettiğim, uçtan uca çalışan ve test edilmiş projeler.<br/>
   <em>Software engineer in the making. Everything here runs, is tested, and ships with CI.</em>
