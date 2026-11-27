@@ -32,17 +32,17 @@
 
 | Proje | Ne yapar | Stack |
 |---|---|---|
-| [linklens](https://github.com/sorcerermedic/linklens) | A URL shortener with click analytics, Redis cache-aside lookups and per-IP token-bucket rate limiting, shipped as a sing | Go · React · Redis |
+| [linklens](https://github.com/sorcerermedic/linklens) | A URL shortener with click analytics, Redis cache-aside lookups and per-IP token-bucket rate limiting, shipped as a sing | Go · React · PostgreSQL · Redis |
 
 ## 📂 Tüm projeler / All projects
 
 <sub>⏳ yakında / coming soon · 🚧 yayın sürüyor / rolling out</sub>
 
 **Temeller / Foundations**  
-taskflow-api ⏳ · ibb-bus-cli ⏳ · [linklens](https://github.com/sorcerermedic/linklens) · mini-http-server ⏳ · tr-belge-ocr ⏳
+taskflow-api ⏳ · [linklens](https://github.com/sorcerermedic/linklens) · ibb-bus-cli ⏳ · mini-http-server ⏳ · tr-belge-ocr ⏳
 
 **Orta seviye / Intermediate**  
-mcp-turkiye-veri ⏳ · pazaryeri ⏳ · turkce-rag ⏳ · devpulse ⏳ · collabboard ⏳ · bytecode-vm ⏳
+pazaryeri ⏳ · collabboard ⏳ · devpulse ⏳ · mcp-turkiye-veri ⏳ · turkce-rag ⏳ · bytecode-vm ⏳
 
 **İleri / Advanced**  
 miniqueue ⏳ · cloudship ⏳ · lsm-raft-kv ⏳ · agent-eval ⏳
