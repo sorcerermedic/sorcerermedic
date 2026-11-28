@@ -19,19 +19,21 @@
 - 🎯 Odak alanlarım: backend sistemleri, dağıtık sistemler, yapay zeka mühendisliği (RAG, ajanlar, MCP)
 - 🧪 Her projemde test, CI, Docker ve iki dilli README standardını uyguluyorum
 - 🇹🇷 Türkiye'ye özgü gerçek problemler için açık kaynak araçlar üretiyorum (İBB verisi, TCMB kurları, Türkçe belge işleme)
-- 🚀 15 projelik portföy serisi yayında: 1/15 repo açık, kalanı sırayla geliyor
+- 🚀 15 projelik portföy serisi yayında: 2/15 repo açık, kalanı sırayla geliyor
 
 ## 🇬🇧 About me
 
 - 🎯 Interests: backend systems, distributed systems, AI engineering (RAG, agents, MCP)
 - 🧪 Every repo ships with tests, CI, Docker and a bilingual README
 - 🌍 I build open-source tools for real local problems (Istanbul transit data, central bank rates, Turkish document extraction)
-- 🚀 A 15-project portfolio series is rolling out: 1/15 repos public so far
+- 🚀 A 15-project portfolio series is rolling out: 2/15 repos public so far
 
+<!-- projects:start -->
 ## 🚀 Öne çıkan projeler / Featured projects
 
 | Proje | Ne yapar | Stack |
 |---|---|---|
+| [taskflow-api](https://github.com/sorcerermedic/taskflow-api) 🚧 | Production-grade task management REST API with JWT auth, rotating refresh tokens, RBAC and a full test pyramid. | TypeScript · NestJS · Prisma · PostgreSQL |
 | [linklens](https://github.com/sorcerermedic/linklens) | A URL shortener with click analytics, Redis cache-aside lookups and per-IP token-bucket rate limiting, shipped as a sing | Go · React · PostgreSQL · Redis |
 
 ## 📂 Tüm projeler / All projects
@@ -39,13 +41,14 @@
 <sub>⏳ yakında / coming soon · 🚧 yayın sürüyor / rolling out</sub>
 
 **Temeller / Foundations**  
-taskflow-api ⏳ · [linklens](https://github.com/sorcerermedic/linklens) · ibb-bus-cli ⏳ · mini-http-server ⏳ · tr-belge-ocr ⏳
+[taskflow-api](https://github.com/sorcerermedic/taskflow-api) 🚧 · [linklens](https://github.com/sorcerermedic/linklens) · ibb-bus-cli ⏳ · mini-http-server ⏳ · tr-belge-ocr ⏳
 
 **Orta seviye / Intermediate**  
 pazaryeri ⏳ · collabboard ⏳ · devpulse ⏳ · mcp-turkiye-veri ⏳ · turkce-rag ⏳ · bytecode-vm ⏳
 
 **İleri / Advanced**  
 miniqueue ⏳ · cloudship ⏳ · lsm-raft-kv ⏳ · agent-eval ⏳
+<!-- projects:end -->
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sorcerermedic&show_icons=true&hide_border=true" alt="stats" />
